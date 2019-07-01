@@ -1,5 +1,5 @@
 
-Roteiro de Certificações
+Trilha de Certificações
 
 OCA - [Fonte](http://certificacaobd.com.br/guia-oracle-12c-oca/)<br>
 
