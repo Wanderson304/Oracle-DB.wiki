@@ -1,2 +1,2 @@
 
-Banco de Dados em Nuvem da Oracle.
+Serviço de Banco de Dados em Nuvem da Oracle.
