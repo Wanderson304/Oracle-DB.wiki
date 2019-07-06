@@ -14,5 +14,5 @@ Formação DBA Oracle
 [Curso Oracle RAC](http://www.rauldba.com.br/cursos/oraclerac/)<br>
 
       
-      Após realizar as duas provas acima você obtêm a certificação OCA.
+      Após realizar as duas provas acima você obtêm a certificação OCA. Buscar vaga de DBA Junior.
 
