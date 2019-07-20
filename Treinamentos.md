@@ -2,4 +2,4 @@
 Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
-Parte 2 - 17 – Backup e Recovery / Backup e Recovery - Considerações - OK
+18 – Estruturas e Processos de Recovery/ Estruturas e Processos de Recovery - Apresentação - ...
