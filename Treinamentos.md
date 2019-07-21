@@ -2,4 +2,5 @@
 Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
-20 – Backups Físicos/ Backups Físicos - OK - ...
+21 – Recovery Completo do Banco de Dados/ Apresentação - ..
+
