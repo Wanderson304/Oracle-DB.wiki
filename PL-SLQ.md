@@ -6,6 +6,6 @@ PL/SLQ
 
 2 - [Oracle PL/SQL Avançado](https://online.mastertraining.com.br/)<br>
 
-
+    Prova - 1Z0-047 – Oracle Database SQL Expert
 
 
