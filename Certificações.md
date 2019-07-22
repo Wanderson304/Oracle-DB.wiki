@@ -19,8 +19,6 @@ Saiba mais sobre os treinamentos [Oficiais Oracle](http://certificacaobd.com.br/
 Cursos Oficias em analises (Realizar um dos cursos abaixo)<br>
 
 - Oracle Database 12c: Administration
-- ?????????
-- ?????????
 
 ====================================================================== <br>
 
