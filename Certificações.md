@@ -14,7 +14,7 @@ OCP - [Fonte](http://certificacaobd.com.br/guia-oracle-12c-ocp/)
 Prova - 1Z0-063 – Oracle Database 12C: Advanced Administration
 
 Após passar na prova será necessário realizar um treinamento Official ORACLE para obter a certificação OCP.<br>
-Saiba mais sobre os treinamentos [Oficiais Oracle](http://certificacaobd.com.br/1z0-063-oracle-database-12c-advanced-administration/)<br>
+Saiba mais sobre os treinamentos [Oficiais Oracle](http://certificacaobd.com.br/guia-oracle-12c-ocp//)<br>
 
 Cursos Oficias em analises (Realizar um dos cursos abaixo)<br>
 
