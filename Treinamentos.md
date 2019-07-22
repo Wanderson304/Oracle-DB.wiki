@@ -2,4 +2,4 @@
 Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
-23 – Export e Import - Prática - OK
+23 – Recovery Manager (RMAN) - Apresentação
