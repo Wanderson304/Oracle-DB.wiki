@@ -6,7 +6,7 @@
 Prova - 1Z0-047 – Oracle Database SQL Expert<br>               
 Prova - 1Z0-062 – Oracle Database 12C: Installation And Administration
              
-Avançar nas demais certificações caso consiga uma vaga na área como DBA Oracle Junior.<br>
+**Avançar nas demais certificações após conseguir uma vaga na área como DBA Oracle Junior.**<br>
 
 ================================================================ <br>
                      
