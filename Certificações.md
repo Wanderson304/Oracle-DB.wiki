@@ -1,16 +1,16 @@
 
 **Trilha de Certificações**
 
-**OCA** - [Fonte](http://certificacaobd.com.br/guia-oracle-12c-oca/)<br>
+**OCA** - [Guia](http://certificacaobd.com.br/guia-oracle-12c-oca/)<br>
 
-Prova - 1Z0-047 – Oracle Database SQL Expert<br>               
+Prova - 1Z0-061 – Oracle Database 12C: SQL  Fundamentals              
 Prova - 1Z0-062 – Oracle Database 12C: Installation And Administration
              
 **Avançar nas demais certificações após conseguir uma vaga na área como DBA Oracle Junior.**<br>
 
 ================================================================ <br>
                      
-**OCP** - [Fonte](http://certificacaobd.com.br/guia-oracle-12c-ocp/) 
+**OCP** - [Guia](http://certificacaobd.com.br/guia-oracle-12c-ocp/) 
 
 Prova - 1Z0-063 – Oracle Database 12C: Advanced Administration
 
@@ -23,7 +23,7 @@ Cursos Oficias em analises (Realizar um dos cursos abaixo)<br>
 
 ================================================================ <br>
 
-**OCM** - [Fonte](http://certificacaobd.com.br/guia-oracle-12c-ocp/) 
+**OCM** - [Guia](http://certificacaobd.com.br/guia-oracle-ocm/) 
 
    OCM é a certificação máxima de um DBA Oracle. Esta certificação atesta que o profissional é de nível altamente<br> qualificado.
 
