@@ -2,13 +2,15 @@ PL/SLQ
 
 **Cursos iniciais**<br>
 
-1 - [Oracle PL/SQL](https://online.mastertraining.com.br/)<br>
+1 - [Oracle SQL](https://online.mastertraining.com.br/)<br>
 
-2 - [Oracle PL/SQL Avançado](https://online.mastertraining.com.br/)<br>
+2 - [Oracle PL/SQL](https://online.mastertraining.com.br/)<br>
+
+3 - [Oracle PL/SQL Avançado](https://online.mastertraining.com.br/)<br>
 
     Prova - 1Z0-061 – Oracle Database 12C: SQL  Fundamentals (Requisito para a OCA)
 
-3 - [Livro - OCA Oracle Database SQL Certified Expert Exam Guide](http://certificacaobd.com.br/guia-oracle-12c-oca/)
+4 - [Livro - OCA Oracle Database SQL Certified Expert Exam Guide](http://certificacaobd.com.br/guia-oracle-12c-oca/)
 
     Prova - 1Z0-047 – Oracle Database SQL Expert (Certificação OCE SQL Expert)
     
