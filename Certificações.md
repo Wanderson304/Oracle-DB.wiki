@@ -34,7 +34,7 @@ Cursos Oficias em analises (Realizar um dos cursos abaixo)<br>
 
 **OCM** - [Guia](http://certificacaobd.com.br/guia-oracle-ocm/) 
 
-   OCM é a certificação máxima de um DBA Oracle. Esta certificação atesta que o profissional é de nível altamente<br> qualificado.
+   OCM é a certificação máxima de um DBA Oracle. Esta certificação atesta que o profissional é de nível<br>altamente qualificado.
 
 
 
