@@ -10,3 +10,4 @@
 [Eduardolegatti - Blog](https://eduardolegatti.blogspot.com/)<br>
 [Alexzaballa - Blog](http://alexzaballa.blogspot.com/)<br>
 [Glufke - Fórum](http://glufke.net/oracle/)<br>
+[Dba-scripts](https://www.dba-scripts.com/articles/rman/rman-backup-script/)
