@@ -2,7 +2,7 @@
 Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
-2 - Ferramentas Administrativa - Conectando usando SQLDeveloper - ...
+2 - Ferramentas Administrativa - Conectando usando SQLDeveloper - OK
 
 Mastertraining - ORACLE - DBA [Apenas teoria]<br>
 28 - Usando Flashback - Prática - OK
