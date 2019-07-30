@@ -2,7 +2,7 @@
 Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
-2 - Ferramentas Administrativa - Conectando usando usando Enterprise Manager - OK
+3 - Gerenciando uma instancia Oracle - Introdução Parte 01 - ...
 
 ===========Observações========<br>
 
