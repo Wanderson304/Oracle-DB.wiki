@@ -1,18 +1,18 @@
 **Comandos do dia a dia**
 
--- Iniciar em uma instacia.
-SET ORACLE_CID=[Nome do banco]
+-- Iniciar em uma instacia.<br>
+set ORACLE_CID=[Nome do banco]
 
--- Logar no banco com sysdba
+-- Logar no banco com sysdba<br>
 sqlplus sys/123 as sysdba
 
--- Gesligar o banco imediantamente
+-- Gesligar o banco imediantamente<br>
 shutdown immediate
 
--- Ligar o banco
+-- Ligar o banco<br>
 startup 
 
--- Exibir informações do arquive log
+-- Exibir informações do arquive log<br>
 archive log list
 
 -- 
