@@ -18,4 +18,6 @@ archive log list
 -- Exibir infomações do banco.<br>
 SELECT * FROM v$database;
 
-
+-- Exibir o nome do banco de dados a qual
+-- você está logado.
+SELECT name from v$database;
