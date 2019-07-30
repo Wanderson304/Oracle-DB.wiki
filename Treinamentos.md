@@ -2,7 +2,7 @@
 Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
-3 - Gerenciando uma instancia Oracle - Shutdown e Startup - ...
+3 - Gerenciando uma instancia Oracle - Shutdown e Startup - OK
 
 ===========Observações========<br>
 
