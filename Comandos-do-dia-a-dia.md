@@ -15,4 +15,7 @@ startup
 -- Exibir informações do arquive log<br>
 archive log list
 
--- 
+-- Exibir infomações do banco.<br>
+SELECT * FROM v$database;
+
+
