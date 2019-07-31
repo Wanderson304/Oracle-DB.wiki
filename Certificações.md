@@ -23,7 +23,7 @@ Prova - 1Z0-047 – Oracle Database SQL Expert -
 
 Prova - 1Z0-063 – Oracle Database 12C: Advanced Administration
 
-Após passar na prova será necessário realizar um treinamento Official ORACLE para obter a certificação OCP.
+Após passar na prova será necessário realizar um treinamento Oficial ORACLE para obter a certificação OCP.
 Saiba mais sobre os treinamentos [Oficiais Oracle](http://certificacaobd.com.br/guia-oracle-12c-ocp//)<br>
 
 Cursos Oficias em analises (Realizar um dos cursos abaixo)<br>
