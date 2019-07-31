@@ -2,7 +2,7 @@
 Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
-3 - Gerenciando uma instancia Oracle - Habilitando o archivelog mode - OK
+3 - Criando um Banco de Dados - Introdução - OK
 
 ===========Observações========<br>
 
