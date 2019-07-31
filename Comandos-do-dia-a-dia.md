@@ -13,7 +13,11 @@ shutdown immediate
 startup 
 
 -- Exibir informações do arquive log<br>
-archive log list
+archive log list;
+
+ou 
+
+SELECT log_mode from v$database;
 
 -- Exibir infomações do banco.<br>
 SELECT * FROM v$database;
