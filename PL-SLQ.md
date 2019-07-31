@@ -5,7 +5,7 @@ PL/SLQ
 1 - [Oracle SQL](https://online.mastertraining.com.br/)<br>
 
 Andamento: Oracle SQL<br>
-Capitulo 01/ Aula 02 - OK
+Capitulo 01/ Aula 03 - ...
 
 2 - [Oracle PL/SQL](https://online.mastertraining.com.br/)<br>
 
