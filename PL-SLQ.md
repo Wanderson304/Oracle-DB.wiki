@@ -18,5 +18,7 @@ Capitulo 01/ Aula 03 - 7:00
     Prova - 1Z0-047 – Oracle Database SQL Expert (Certificação OCE SQL Expert)
     
 
+**Cursos práticos**
 
+[Modelar aplicação revenda de veículos](https://www.youtube.com/watch?v=9XCLg7G_DdY&list=PLfvdgfXF3rUnhmVT00B2SyN6rvvM_MCAL&index=1)<br>
 
