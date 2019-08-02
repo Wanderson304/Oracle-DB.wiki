@@ -12,8 +12,8 @@ Prova - 1Z0-072 – Administração do Oracle Database 12c R2 -
 [Preparação 1](https://www.udemy.com/270-questoes-para-exame-1z0-062-oracle-administracao/)
 [Preparação 2](https://www.kasolution.com.br/Oracle/97003/Curso/O/S)
 
-      Se atentar as mudanças da certificações! A Prova - 1Z0-061 – Oracle Database 12C: SQL  Fundamentals<br>
-      Será removida em Novembro de 2019.
+      Se atentar as mudanças da certificações! 
+      A Prova - 1Z0-061 – Oracle Database 12C: SQL  Fundamentals Será removida em Novembro de 2019.
              
 **Avançar nas demais certificações após conseguir uma vaga na área como DBA Oracle Junior.**<br>
 
