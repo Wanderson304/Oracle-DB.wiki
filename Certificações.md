@@ -21,7 +21,7 @@ Prova - 1Z0-072 – Administração do Oracle Database 12c R2 -
 
 **OCE** - [Guia](http://certificacaobd.com.br/guia-oracle-12c-oca/)<br>
 
-OCE SQL Expert **(Descontinuada)**<br>
+OCE SQL Expert **(Descontinuada. Porém usar o material para nova OCA SQL)**<br>
 Prova - 1Z0-047 – Oracle Database SQL Expert - 
 [Preparação 1](https://www.udemy.com/certificacao-oracle-12c-sql-expert/) - 
 [Preparação 2](https://www.udemy.com/220-exercicios-resolvidos-para-sql-fundamentals-e-sq-expert/)
