@@ -27,7 +27,7 @@ Prova - 1Z0-047 – Oracle Database SQL Expert -
 [Preparação 2](https://www.udemy.com/220-exercicios-resolvidos-para-sql-fundamentals-e-sq-expert/)<br>
 
 OCA Oracle Database SQL - **Nova**<br>
-Prova  1Z0-071 - 
+Prova - 1Z0-071 - 
 [Prepaação 1](https://www.udemy.com/certificacao-oracle-1z0-071-oracle-database-sql/)
 
 ================================================================ <br>
