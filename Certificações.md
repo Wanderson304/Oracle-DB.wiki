@@ -9,8 +9,7 @@ Prova - 1Z0-006 - Oracle Database Foundations [Fonte](https://education.oracle.c
 
 Prova - 1Z0-061 – Oracle Database 12C: SQL Fundamentals - [Preparação](https://www.udemy.com/certificacao-oracle-12c-1z0-061-fundamentos-sql/)            
 Prova - 1Z0-072 – Administração do Oracle Database 12c R2 - 
-[Preparação 1](https://www.udemy.com/270-questoes-para-exame-1z0-062-oracle-administracao/)
-[Preparação 2](https://www.kasolution.com.br/Oracle/97003/Curso/O/S)
+[Preparação](https://www.udemy.com/270-questoes-para-exame-1z0-062-oracle-administracao/) 
 
       Se atentar as mudanças da certificações! 
       Prova 1Z0-061 Oracle Database 12C: SQL Fundamentals Será removida em Novembro de 2019.
@@ -37,7 +36,9 @@ Prova - 1Z0-071 -
 Passo 1:<br>
 
 Realizar um curso Oficial Oracle<br>
-Oracle Database 12c R2: Workshop de Administração Ed 3 - (Curso selecionado até o momento)<br>
+(Curso selecionado até o momento)<br>
+
+Oracle Database 12c R2: Workshop de Administração Ed 3 - [Treinamento Oficial](https://www.kasolution.com.br/Oracle/97003/Curso/O/S)
 
 Passo 2:<br>
 
