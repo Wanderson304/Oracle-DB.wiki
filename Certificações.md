@@ -1,14 +1,18 @@
 
 **Trilha de Certificações**
 
+**Fundamentos**
+
+Prova - 1Z0-006 - Oracle Database Foundations [Fonte](https://education.oracle.com/products/trackp_371#top)
+
 **OCA** - [Guia](http://certificacaobd.com.br/guia-oracle-12c-oca/)<br>
 
 Prova - 1Z0-061 – Oracle Database 12C: SQL  Fundamentals - [Preparação](https://www.udemy.com/certificacao-oracle-12c-1z0-061-fundamentos-sql/)            
-Prova - 1Z0-062 – Oracle Database 12C: Installation And Administration
+Prova - 1Z0-072 – Administração do Oracle Database 12c R2 - 
 [Preparação 1](https://www.udemy.com/270-questoes-para-exame-1z0-062-oracle-administracao/)
 [Preparação 2](https://www.kasolution.com.br/Oracle/97003/Curso/O/S)
 
-      A preparação 2 é um treinamento Oficial na Kasolution que servirá como requisito para OCP.
+      Se atentar as mudanças da certificações!
              
 **Avançar nas demais certificações após conseguir uma vaga na área como DBA Oracle Junior.**<br>
 
