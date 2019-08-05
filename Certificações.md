@@ -37,12 +37,12 @@ Prova - 1Z0-071 -
 Realizar um curso Oficial Oracle<br>
 (Curso selecionado até o momento)<br>
 
-Oracle Database 12c: Administration Workshp- [Treinamento Oficial](https://education.oracle.com/oracle-database-12c-administrator-certified-professional/trackp_249)
+Oracle Database 12c: Administration Workshop- [Treinamento Oficial](https://education.oracle.com/oracle-database-12c-administrator-certified-professional/trackp_249)
 
 **Passo 2**<br>
 
 Passar no exame abaixo<br>
-Prova - 1Z0-063 - Administração Avançada do Oracle Database 12cR2
+Prova - 1Z0-063 - Oracle Database 12c: Advanced Administration
 
 ================================================================ <br>
 
