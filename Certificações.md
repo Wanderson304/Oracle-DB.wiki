@@ -46,9 +46,35 @@ Prova - 1Z0-063 - Oracle Database 12c: Advanced Administration
 
 ================================================================ <br>
 
-**OCE** - [Guia](http://www.google.com) 
+**OCE** - [Guia](https://education.oracle.com/oracle-certification-paths-all?intcmp=WWOUOCOMCERTFEATURESTORY) 
 
-   OCE é a certificação que comprova a especialização em uma determinado assunto de Oracle.
+   OCE são certificações que comprovam a especialização em uma determinado assunto de banco de Dados Oracle.
+
+   **Certificação**<br>
+   [Oracle Certified Expert, Oracle Database 12c: Performance Management and Tuning (Option 1) Certification Overview](https://education.oracle.com/oracle-certified-expert-oracle-database-12c-performance-management-and-tuning-option-1/trackp_350)
+
+      Prova 1Z0-064 - Oracle Database 12c: Performance Management and Tuning
+
+   **Certificação**<br>
+   [Oracle Database 12c Maximum Availability Certified Expert Certification Overview](https://education.oracle.com/oracle-database-12c-maximum-availability-certified-expert/trackp_395)
+
+      Para obter a certificação é necessário ter as três certificações abaixo:
+
+      - Oracle Database 12c Administrator Certified Professional
+      - Oracle Certified Expert, Oracle Database 12c: RAC and Grid Infrastructure Administration
+      - Oracle Certified Expert, Oracle Database 12c: Data Guard Administration
+
+        Após ter as três certificações acima voce ganhar a certificação Availability Certified Expert.
+
+      
+
+      
+
+
+   
+
+
+
 
 
 
