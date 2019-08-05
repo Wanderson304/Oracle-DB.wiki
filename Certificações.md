@@ -26,11 +26,11 @@ Prova - 1Z0-047 – Oracle Database SQL Expert -
 
 OCA Oracle Database SQL - **Nova**<br>
 Prova - 1Z0-071 - 
-[Prepaação 1](https://www.udemy.com/certificacao-oracle-1z0-071-oracle-database-sql/)
+[Preparação](https://www.udemy.com/certificacao-oracle-1z0-071-oracle-database-sql/)
 
 ================================================================ <br>
                     
-**OCP** 
+**OCP** - [Guia](https://education.oracle.com/oracle-database-12c-administrator-certified-professional/trackp_249)
 
 **Passo 1**<br>
 
@@ -46,9 +46,9 @@ Prova - 1Z0-063 - Oracle Database 12c: Advanced Administration
 
 ================================================================ <br>
 
-**OCM** - [Guia](http://certificacaobd.com.br/guia-oracle-ocm/) 
+**OCE** - [Guia](http://www.google.com) 
 
-   OCM é a certificação máxima de um DBA Oracle. Esta certificação atesta que o profissional é de nível<br>altamente qualificado.
+   OCE é a certificação que comprova a especialização em uma determinado assunto de Oracle.
 
 
 
