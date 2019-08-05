@@ -7,12 +7,11 @@ Prova - 1Z0-006 - Oracle Database Foundations [Fonte](https://education.oracle.c
 
 **OCA** - [Guia](https://education.oracle.com/oracle-database-12c-r2-administration-certified-associate/trackp_492)<br>
 
-Prova - 1Z0-061 – Oracle Database 12C: SQL Fundamentals - [Preparação](https://www.udemy.com/certificacao-oracle-12c-1z0-061-fundamentos-sql/)            
-Prova - 1Z0-072 – Administração do Oracle Database 12c R2 - 
+Prova - 1Z0-071 – Oracle Database SQL - [Preparação](https://www.udemy.com/certificacao-oracle-12c-1z0-061-fundamentos-sql/)            
+Prova - 1Z0-062 – Oracle Database 12c Administration - 
 [Preparação](https://www.udemy.com/270-questoes-para-exame-1z0-062-oracle-administracao/) 
 
       Se atentar as mudanças da certificações! 
-      Prova 1Z0-061 Oracle Database 12C: SQL Fundamentals Será removida em Novembro de 2019.
              
 **Avançar nas demais certificações após conseguir uma vaga na área como DBA Oracle Junior.**<br>
 
@@ -33,14 +32,14 @@ Prova - 1Z0-071 -
                     
 **OCP** - [Preparação 1](https://www.udemy.com/certificacao-oracle-1z0-071-oracle-database-sql/)<br> 
 
-Passo 1:<br>
+**Passo 1**<br>
 
 Realizar um curso Oficial Oracle<br>
 (Curso selecionado até o momento)<br>
 
-Oracle Database 12c R2: Workshop de Administração Ed 3 - [Treinamento Oficial](https://www.kasolution.com.br/Oracle/97003/Curso/O/S)
+Oracle Database 12c: Administration Workshp- [Treinamento Oficial](https://education.oracle.com/oracle-database-12c-administrator-certified-professional/trackp_249)
 
-Passo 2:<br>
+**Passo 2**<br>
 
 Passar no exame abaixo<br>
 Prova - 1Z0-073 - Administração Avançada do Oracle Database 12cR2
