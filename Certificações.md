@@ -42,7 +42,7 @@ Oracle Database 12c: Administration Workshp- [Treinamento Oficial](https://educa
 **Passo 2**<br>
 
 Passar no exame abaixo<br>
-Prova - 1Z0-073 - Administração Avançada do Oracle Database 12cR2
+Prova - 1Z0-063 - Administração Avançada do Oracle Database 12cR2
 
 ================================================================ <br>
 
