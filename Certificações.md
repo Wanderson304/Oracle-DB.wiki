@@ -1,11 +1,11 @@
 
 **Trilha de Certificações**
 
-**Fundamentos**
+**Fundamentos** - [Guia](https://education.oracle.com/oracle-database-foundations-certified-junior-associate/trackp_371)
 
-Prova - 1Z0-006 - Oracle Database Foundations [Fonte](https://education.oracle.com/products/trackp_371#top)
+Prova - 1Z0-006 - Oracle Database Foundations - [Preparação](https://www.udemy.com/certificacao-oracle-1z0-071-oracle-database-sql/)<br> 
 
-**OCA** - [Guia](https://education.oracle.com/oracle-database-12c-r2-administration-certified-associate/trackp_492)<br>
+**OCA** - [Guia](https://education.oracle.com/oracle-database-12c-administrator-certified-associate/trackp_248)<br>
 
 Prova - 1Z0-071 – Oracle Database SQL - [Preparação](https://www.udemy.com/certificacao-oracle-12c-1z0-061-fundamentos-sql/)            
 Prova - 1Z0-062 – Oracle Database 12c Administration - 
@@ -30,7 +30,7 @@ Prova - 1Z0-071 -
 
 ================================================================ <br>
                     
-**OCP** - [Preparação 1](https://www.udemy.com/certificacao-oracle-1z0-071-oracle-database-sql/)<br> 
+**OCP** 
 
 **Passo 1**<br>
 
