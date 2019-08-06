@@ -7,8 +7,9 @@ PL/SLQ
 Andamento: Oracle SQL<br>
 Capitulo 01/ Aula 03 - 7:00
 
-Nome do banco: curso_sql
-senha: 123
+Nome do banco: curso_sql <br>
+SID: cursosql<br>
+Senha: 123
 
 2 - [Oracle PL/SQL](https://online.mastertraining.com.br/)<br>
 
