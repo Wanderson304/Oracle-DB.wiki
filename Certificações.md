@@ -60,7 +60,7 @@ Prova - 1Z0-063 - Oracle Database 12c: Advanced Administration
 
       Para obter a certificação é necessário ter as três certificações abaixo:
 
-      - Oracle Database 12c Administrator Certified Professional
+      - Oracle Database 12c Administrator Certified Professional (OCP)
       - Oracle Certified Expert, Oracle Database 12c: RAC and Grid Infrastructure Administration
       - Oracle Certified Expert, Oracle Database 12c: Data Guard Administration
 
