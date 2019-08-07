@@ -19,7 +19,7 @@ Senha: 123
 
 4 - [Livro - OCA Oracle Database SQL Certified Expert Exam Guide](http://certificacaobd.com.br/guia-oracle-12c-oca/)
 
-    Prova - 1Z0-047 – Oracle Database SQL Expert (Certificação OCE SQL Expert)
+    Prova - 1Z0-071 – Oracle Database SQL (OCA em SQL)
     
 
 **Cursos práticos**
