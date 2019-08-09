@@ -22,6 +22,6 @@ SELECT log_mode from v$database;
 -- Exibir infomações do banco.<br>
 SELECT * FROM v$database;
 
--- Exibir o nome do banco de dados a qual
+-- Exibir o nome do banco de dados a qual <br>
 -- você está logado.
 SELECT name from v$database;
