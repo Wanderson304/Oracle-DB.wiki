@@ -7,7 +7,7 @@ PL/SLQ
 Andamento: Oracle SQL<br>
 Capitulo 02/ Aula 01 - ...
 
-Nome do banco: curso_sql <br>
+Nome do banco: cursosql <br>
 SID: cursosql<br>
 Senha: 123
 
