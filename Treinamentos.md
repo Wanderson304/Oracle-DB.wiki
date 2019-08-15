@@ -2,7 +2,7 @@
 Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
-4 - Criando um Banco de Dados - Parte 2 - OK
+4 - Criando um Banco de Dados - OK
 
 ===========Observações========<br>
 
