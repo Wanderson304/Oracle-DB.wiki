@@ -4,3 +4,5 @@ Erro: [TNS LISTENER ERRO DE ADAPTADOR DE PROTOCOLO](http://glufke.net/oracle/vie
 Erro: [ORA-27101: shared memory realm does not exist](http://glufke.net/oracle/viewtopic.php?t=7974)<br>
 Erro: [ORA-12560: TNS:protocol adapter errorORA-12560: TNS:protocol adapter error](http://glufke.net/oracle/viewtopic.php?t=4674)<br>
 Erro: [SP2-0750: You may need to set ORACLE_HOME to your Oracle software directory](https://www.experts-exchange.com/questions/23137229/SP2-0750-You-may-need-to-set-ORACLE-HOME-to-your-Oracle-software-directory.html)<br>
+Erro: [SP2-0750](https://cursos.alura.com.br/forum/topico-o-path-para-o-oracle-naofunciona-18992)<br>
+
