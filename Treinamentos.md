@@ -2,7 +2,7 @@
 Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
-4 - Criando um Banco de Dados - OK
+5 - Visões do dicionário de  Dados - ...
 
 ===========Observações========<br>
 
