@@ -2,7 +2,7 @@
 Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
-5 - Visões do dicionário de  Dados - ...
+6 - Mantendo o control File / Parte 1 - 00:00
 
 ===========Observações========<br>
 
