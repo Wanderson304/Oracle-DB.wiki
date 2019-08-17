@@ -31,5 +31,7 @@ ou
  
 -- Exibir parametros do spfile.<br>
    show parameter spfile<br>
+
+
    
 
