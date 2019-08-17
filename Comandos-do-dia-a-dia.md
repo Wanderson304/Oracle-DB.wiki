@@ -28,6 +28,8 @@ ou
 
 -- Exibir os control files do banco <br>
    select * from v$controlfile<br>
-   
+ 
+-- Exibir parametros do spfile.<br>
+   show parameter spfile<br>
    
 
