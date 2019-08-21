@@ -8,3 +8,5 @@
 
 [Backup Básico com RMAN](http://www2.siltechconsult.com.br/?p=53)<br>
 
+[Mini Manual de Backup](http://nervinformatica.com.br/blog/index.php/2017/05/22/oracle-mini-manual-de-backup/)<br>
+
