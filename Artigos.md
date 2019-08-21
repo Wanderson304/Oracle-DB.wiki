@@ -10,3 +10,6 @@
 
 [Mini Manual de Backup](http://nervinformatica.com.br/blog/index.php/2017/05/22/oracle-mini-manual-de-backup/)<br>
 
+[Estágios de inicialização do Oracle (NOMOUNT | MOUNT | OPEN)](https://www.oracle.com/technetwork/pt/articles/database-performance/estagios-inicializacao-oracle-2300597-ptb.html)<br>
+
+
