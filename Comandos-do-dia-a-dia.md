@@ -1,36 +1,33 @@
 **Comandos do dia a dia**
 
--- Iniciar em uma instacia.<br>
-   set ORACLE_CID=[Nome do banco]
+**Iniciar em uma instacia.**<br>
+  -- set ORACLE_CID=[Nome do banco]
 
--- Logar no banco com sysdba<br>
-   sqlplus sys/123 as sysdba
+**Logar no banco com sysdba**<br>
+  -- sqlplus sys/123 as sysdba
 
--- Gesligar o banco imediantamente<br>
-   shutdown immediate
+**Gesligar o banco imediantamente**<br>
+   -- shutdown immediate
 
--- Ligar o banco<br>
-   startup 
+**Ligar o banco**<br>
+   -- startup 
 
--- Exibir informações do arquive log<br>
-   archive log list;
+**Exibir informações do arquive log**<br>
+  --- archive log list;<br>
+ou
+   -- SELECT log_mode from v$database;<br>
 
-ou 
+**Exibir infomações do banco**<br>
+   -- SELECT * FROM v$database;
 
-   SELECT log_mode from v$database;
+**Exibir o nome do banco de dados a qual você está logado.**<br>
+   -- SELECT name from v$database;
 
--- Exibir infomações do banco.<br>
-   SELECT * FROM v$database;
-
--- Exibir o nome do banco de dados a qual <br>
-   você está logado.<br>
-   SELECT name from v$database;
-
--- Exibir os control files do banco <br>
-   select * from v$controlfile<br>
+**Exibir os control files do banco**<br>
+   -- select * from v$controlfile<br>
  
--- Exibir parametros do spfile.<br>
-   show parameter spfile<br>
+**Exibir parametros do spfile**<br>
+   -- show parameter spfile<br>
 
 
    
