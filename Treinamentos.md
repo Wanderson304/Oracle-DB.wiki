@@ -2,7 +2,8 @@
 Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
-4 – Criando um Banco de Dados / Introdução - ...
+
+6 - Mantendo Control File - ..
 
 ===========Observações========<br>
 
