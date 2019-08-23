@@ -8,19 +8,19 @@
 
 **Desligar e ligar o Banco**<br>
 
-   Desligar imediatamente<br>
+   - Desligar imediatamente<br>
    -- shutdown immediate
 
-   Abortar desligamento<br>
+   - Abortar desligamento<br>
    -- shutdown abort
 
-   Ligar o banco<br>
+   - Ligar o banco<br>
    -- startup 
 
-   Forçar ligamento
+   - Forçar ligamento
    -- startup force
 
-   Ligar o banco e monta-lo<br>
+   - Ligar o banco e monta-lo<br>
    -- startup nomount
 
 **Exibir informações do arquive log**<br>
@@ -39,10 +39,10 @@ ou<br>
  
 **Exibir parametros do spfile**<br>
   
-   **Parametros do spfile**<br>
+   - Parametros do spfile<br>
    -- show parameter spfile<br>
    
-   **Parametros do open_cursors**<br>
+   - Parametros do open_cursors<br>
    -- show parameter open_cursors<br>
 
 
