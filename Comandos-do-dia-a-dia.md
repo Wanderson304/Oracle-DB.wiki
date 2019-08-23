@@ -38,7 +38,13 @@ ou<br>
    -- select * from v$controlfile<br>
  
 **Exibir parametros do spfile**<br>
+  
+   **Parametros do spfile**<br>
    -- show parameter spfile<br>
+   
+   **Parametros do open_cursors**<br>
+   -- show parameter open_cursors<br>
+
 
 
    
