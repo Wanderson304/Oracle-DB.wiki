@@ -1,5 +1,11 @@
 **Comandos do dia a dia**
 
+OBS<br> 
+
+Sempre desligar o banco ao sair do lab.<br>
+Montar ao retorar. Setar o ORACLE_CID = curso<br>
+Em seguida ligar o banco<br>
+
 **Iniciar em uma instacia.**<br>
   -- set ORACLE_CID=[Nome do banco]
 
@@ -24,7 +30,11 @@
    -- startup nomount
 
    - Ligar o banco apontado para um caminho especifico<br>
-   -- [F]:\Caminho\caminho\caminho\caminho\[arquivo .ora]
+   -- startup [F]:\Caminho\caminho\caminho\caminho\[arquivo .ora]<br>
+      exemplo: <br>
+      -- startup pfile=F:\oracle\admin\curso\pfile\onit.ora
+
+   
 
 **Exibir informações do arquive log**<br>
   --- archive log list;<br>
