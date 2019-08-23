@@ -24,7 +24,7 @@ Montar ao retorar<br>
    - Ligar o banco<br>
    -- startup 
 
-   - Forçar ligamento
+   - Forçar ligamento<br>
    -- startup force
 
    - Ligar o banco e monta-lo<br>
