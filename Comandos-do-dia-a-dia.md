@@ -3,8 +3,9 @@
 OBS<br> 
 
 Sempre desligar o banco ao sair do lab.<br>
-Montar ao retorar. Setar o ORACLE_CID = curso<br>
-Em seguida ligar o banco<br>
+Montar ao retorar<br>
+- Setar o ORACLE_CID = curso para o banco curso em seguida ligar o banco com o comando startup<br>
+- Setar o ORACLE_CID = cursosql para o bancosql em seguida ligar o banco com o comando startup<br>
 
 **Setar o CID de uma instâcia.**<br>
   -- set ORACLE_CID=[Nome do banco]
