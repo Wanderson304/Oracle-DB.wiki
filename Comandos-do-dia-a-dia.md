@@ -6,15 +6,23 @@
 **Logar no banco com sysdba**<br>
   -- sqlplus sys/123 as sysdba
 
-**Gesligar o banco imediantamente**<br>
+**Desligar e ligar o Banco**<br>
+
+   Desligar imediatamente<br>
    -- shutdown immediate
 
-**Ligar o banco**<br>
+   Abortar desligamento<br>
+   -- shutdown abort
+
+   Ligar o banco<br>
    -- startup 
+
+   Ligar o banco e monta-lo<br>
+   -- startup nomount
 
 **Exibir informações do arquive log**<br>
   --- archive log list;<br>
-ou
+ou<br>
    -- SELECT log_mode from v$database;<br>
 
 **Exibir infomações do banco**<br>
