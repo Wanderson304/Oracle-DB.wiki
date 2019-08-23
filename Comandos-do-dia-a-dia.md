@@ -37,12 +37,12 @@ ou<br>
 **Exibir o nome do banco de dados a qual você está logado.**<br>
    -- SELECT name from v$database;
 
-**Exibir os control files do banco**<br>
+**Manipunando arquivos controlfiles e spfiles do banco**<br>
+
+   - Exibir arquivo controlfile<br>
    -- select * from v$controlfile<br>
- 
-**Exibir parametros do spfile**<br>
   
-   - Parametros do spfile<br>
+   - Exibir parametros do spfile<br>
    -- show parameter spfile<br>
    
    - Parametros do open_cursors<br>
