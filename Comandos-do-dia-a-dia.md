@@ -23,6 +23,9 @@
    - Ligar o banco e monta-lo<br>
    -- startup nomount
 
+   - Ligar o banco apontado para um caminho especifico<br>
+   -- [F]:\Caminho\caminho\caminho\caminho\[arquivo .ora]
+
 **Exibir informações do arquive log**<br>
   --- archive log list;<br>
 ou<br>
