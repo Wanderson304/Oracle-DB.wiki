@@ -17,6 +17,9 @@
    Ligar o banco<br>
    -- startup 
 
+   Forçar ligamento
+   -- startup force
+
    Ligar o banco e monta-lo<br>
    -- startup nomount
 
