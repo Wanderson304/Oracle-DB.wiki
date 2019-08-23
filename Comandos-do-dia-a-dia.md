@@ -6,7 +6,7 @@ Sempre desligar o banco ao sair do lab.<br>
 Montar ao retorar. Setar o ORACLE_CID = curso<br>
 Em seguida ligar o banco<br>
 
-**Iniciar em uma instacia.**<br>
+**Setar o CID de uma instâcia.**<br>
   -- set ORACLE_CID=[Nome do banco]
 
 **Logar no banco com sysdba**<br>
