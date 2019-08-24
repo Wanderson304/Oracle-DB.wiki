@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-6 - Mantendo Control File - Controlfile Part 2 - OK
+7 – Mantendo Arquivos de Redo Log / Redo Log File - Apresentação - ...
 
 ===========Observações========<br>
 
