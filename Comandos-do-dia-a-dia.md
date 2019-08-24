@@ -47,6 +47,9 @@ Montar ao retorar<br>
    - Ativar archive log no banco<br>
    -- alter database archivelog<br>
 
+   - Abrir o banco após ativar archive log<br>
+   -- alter database open;
+
 
 **Exibir infomações do banco**<br>
    -- SELECT * FROM v$database;
