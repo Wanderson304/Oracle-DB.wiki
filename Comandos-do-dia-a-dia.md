@@ -51,9 +51,12 @@ Montar ao retorar<br>
    -- SELECT archiver<br>
    -- FROM v$instance;<br>
    
-
    - Abrir o banco após ativar archive log<br>
    -- alter database open;
+   
+   - Obter informações sobre grupos e membros de archive log<br>
+   -- SELECT group#, sequence#, bytes, members, status<br>
+   -- FROM v$log;<br>
 
 
 **Exibir infomações do banco**<br>
