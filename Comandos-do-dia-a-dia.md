@@ -57,6 +57,9 @@ Montar ao retorar<br>
    - Obter informações sobre grupos e membros de archive log<br>
    -- SELECT group#, sequence#, bytes, members, status<br>
    -- FROM v$log;<br>
+   
+   - Exibir informação do caminho onde está os arquivos de archive log<br>
+   -- select * from v$logfile;<br>
 
 
 **Exibir infomações do banco**<br>
