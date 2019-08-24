@@ -47,6 +47,11 @@ Montar ao retorar<br>
    - Ativar archive log no banco<br>
    -- alter database archivelog<br>
 
+   - Verificar se o serviço de archive log foi iniciado<br>
+   -- SELECT archiver<br>
+   -- FROM v$instance;<br>
+   
+
    - Abrir o banco após ativar archive log<br>
    -- alter database open;
 
