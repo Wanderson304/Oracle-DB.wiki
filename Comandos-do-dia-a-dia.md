@@ -37,10 +37,16 @@ Montar ao retorar<br>
 
    
 
-**Exibir informações do arquive log**<br>
-  --- archive log list;<br>
-ou<br>
+**Informações do arquive log**<br>
+  
+   - Exibir infomações do archive log<br>
+   -- archive log list;<br>
+      ou<br>
    -- SELECT log_mode from v$database;<br>
+
+   - Ativar archive log no banco<br>
+   -- alter database archivelog<br>
+
 
 **Exibir infomações do banco**<br>
    -- SELECT * FROM v$database;
