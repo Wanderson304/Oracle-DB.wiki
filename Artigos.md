@@ -12,7 +12,7 @@
 
 [Mini Manual de Backup](http://nervinformatica.com.br/blog/index.php/2017/05/22/oracle-mini-manual-de-backup/)<br>
 
-[Conceitos sobre Backups com o RMAN](https://www.fabioprado.net/2011/03/serie-rman-parte-1-entendendo-o-rman.html) - Andamento... <br> - 
+[Conceitos sobre Backups com o RMAN](https://www.fabioprado.net/2011/03/serie-rman-parte-1-entendendo-o-rman.html) - OK <br> - 
 
 [Backup Básico com RMAN](http://www2.siltechconsult.com.br/?p=53)<br>
 
