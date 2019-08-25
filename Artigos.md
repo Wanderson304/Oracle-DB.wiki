@@ -18,13 +18,21 @@
 
 **Oracle Clusterware**
 
-[Oracle Clusterware – Arquitetura – Parte 1 – Daemons e Processos](https://www.viniciusdba.com.br/blog/2010/04/21/oracle-clusterware-arquitetura-parte-1-daemons-e-processos/)<br>
+[Oracle Clusterware – Arquitetura – Parte 1 – Daemons e Processos ](https://www.viniciusdba.com.br/blog/2010/04/21/oracle-clusterware-arquitetura-parte-1-daemons-e-processos/)<br>
+
+[Oracle Clusterware – Arquitetura – Parte 2 – Principais Arquivos: Voting Disk e OCR](https://www.viniciusdba.com.br/blog/2010/05/05/oracle-clusterware-–-arquitetura-–-parte-2-–-principais-arquivos-voting-disk-e-oc/)<br>
+
+[Oracle Clusterware – Arquitetura – Parte 3 – Redes Pública e Privada ](https://www.viniciusdba.com.br/blog/2010/06/02/oracle-clusterware-–-arquitetura-–-parte-3-–-redes-publica-e-privada/)<br>
+
+[Oracle Clusterware – Rotinas Administrativas – Parte 1 – Start e Stop](https://www.viniciusdba.com.br/blog/2010/07/14/oracle-clusterware-–-rotinas-administrativas-–-parte-1-–-start-e-stop/)<br>
 
 [Oracle Clusterware – Rotinas Administrativas – Parte 2 – crsctl](https://www.viniciusdba.com.br/blog/2010/07/19/oracle-clusterware-–-rotinas-administrativas-–-parte-2-–-crsctl/)<br>
 
 [Oracle Clusterware – Rotinas Administrativas – Parte 3 – srvctl](https://www.viniciusdba.com.br/blog/2010/07/26/oracle-clusterware-–-rotinas-administrativas-–-parte-3-–-srvctl/)<br>
 
-[]()<br>
-[]()<br>
-[]()<br>
+[Oracle Clusterware – Rotinas Administrativas – Parte 4 – crs_stat](https://www.viniciusdba.com.br/blog/2010/08/10/oracle-clusterware-–-rotinas-administrativas-–-parte-4-–-crs_stat/)<br>
+
+[Oracle Clusterware – Rotinas Administrativas – Parte 5 – crs_start, crs_stop e crs_relocate ](https://www.viniciusdba.com.br/blog/2010/08/16/oracle-clusterware-–-rotinas-administrativas-–-parte-5–-crs_start-crs_stop-e-crs_relocate/)<br>
+
+
 
