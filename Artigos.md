@@ -14,7 +14,7 @@
 
 [Conceitos sobre Backups com o RMAN](https://www.fabioprado.net/2011/03/serie-rman-parte-1-entendendo-o-rman.html) - OK <br> 
 
-[Backup Básico com RMAN](http://www2.siltechconsult.com.br/?p=53)<br>
+[Backup Básico com RMAN](http://www2.siltechconsult.com.br/?p=53) - OK <br>
 
 **Oracle Clusterware**
 
