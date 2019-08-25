@@ -19,6 +19,7 @@ Blogs<br>
 [Alexzaballa - Blog](http://alexzaballa.blogspot.com/)<br>
 [Nerv informatica - Blog](http://nervinformatica.com.br/blog/)<br>
 [viniciusdba](https://www.viniciusdba.com.br/blog/)<br>
+[DBArj](https://www.dbarj.com.br/)<br>
 
 Fóruns<br>
 
