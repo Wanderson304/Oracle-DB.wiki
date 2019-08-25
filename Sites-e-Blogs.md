@@ -21,6 +21,7 @@ Blogs<br>
 [Nerv informatica - Blog](http://nervinformatica.com.br/blog/)<br>
 [viniciusdba](https://www.viniciusdba.com.br/blog/)<br>
 [DBArj](https://www.dbarj.com.br/)<br>
+[Eduardo Legatti](https://eduardolegatti.blogspot.com/)<br>
 
 Fóruns<br>
 
