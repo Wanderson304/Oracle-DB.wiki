@@ -6,7 +6,7 @@
 
 [Conhecendo melhor seu banco de Dados](http://databaseguard.blogspot.com/2013/02/conhecendo-melhor-seu-banco-de-dados.html)<br>
 
-[Estágios de inicialização do Oracle (NOMOUNT | MOUNT | OPEN)](https://www.oracle.com/technetwork/pt/articles/database-performance/estagios-inicializacao-oracle-2300597-ptb.html)<br>
+[Estágios de inicialização do Oracle (NOMOUNT | MOUNT | OPEN)](https://www.oracle.com/technetwork/pt/articles/database-performance/estagios-inicializacao-oracle-2300597-ptb.html) - OK<br>
 
 **Backup**<br>
 
