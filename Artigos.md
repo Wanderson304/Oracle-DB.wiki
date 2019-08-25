@@ -40,3 +40,5 @@
 
 [Oracle Clusterware – Rotinas Administrativas – Parte 8 – Análise e Troubleshooting](https://www.viniciusdba.com.br/blog/2010/09/01/oracle-clusterware-–-rotinas-administrativas-–-parte-8-–-troubleshooting/)<br>
 
+
+
