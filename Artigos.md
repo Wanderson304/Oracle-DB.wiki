@@ -20,11 +20,11 @@
 
 [Oracle Clusterware – Arquitetura – Parte 1 – Daemons e Processos](https://www.viniciusdba.com.br/blog/2010/04/21/oracle-clusterware-arquitetura-parte-1-daemons-e-processos/)<br>
 
-[Oracle Clusterware – Rotinas Administrativas – Parte 6 – ocrcheck, ocrdump e ocrconfig](https://www.viniciusdba.com.br/blog/2010/08/18/oracle-clusterware-–-rotinas-administrativas-–-parte-6-–-ocrcheck-ocrdump-e-ocrconfig/)<br>
+[Oracle Clusterware – Rotinas Administrativas – Parte 2 – crsctl](https://www.viniciusdba.com.br/blog/2010/07/19/oracle-clusterware-–-rotinas-administrativas-–-parte-2-–-crsctl/)<br>
 
 [Oracle Clusterware – Rotinas Administrativas – Parte 3 – srvctl](https://www.viniciusdba.com.br/blog/2010/07/26/oracle-clusterware-–-rotinas-administrativas-–-parte-3-–-srvctl/)<br>
 
 []()<br>
 []()<br>
 []()<br>
-[]()<br>
+
