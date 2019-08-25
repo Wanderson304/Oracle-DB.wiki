@@ -64,7 +64,8 @@ Prova - 1Z0-063 - Oracle Database 12c: Advanced Administration
       - Oracle Certified Expert, Oracle Database 12c: RAC and Grid Infrastructure Administration
       - Oracle Certified Expert, Oracle Database 12c: Data Guard Administration
 
-        Após ter as três certificações acima voce ganhar a certificação Availability<br> Certified Expert.
+        Após ter as três certificações acima voce ganhar a certificação Availability<br> 
+        Certified Expert.<br>
 
       
 
