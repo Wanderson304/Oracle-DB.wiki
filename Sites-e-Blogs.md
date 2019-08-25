@@ -18,6 +18,7 @@ Blogs<br>
 [Eduardolegatti - Blog](https://eduardolegatti.blogspot.com/)<br>
 [Alexzaballa - Blog](http://alexzaballa.blogspot.com/)<br>
 [Nerv informatica - Blog](http://nervinformatica.com.br/blog/)<br>
+[viniciusdba](https://www.viniciusdba.com.br/blog/)<br>
 
 Fóruns<br>
 
