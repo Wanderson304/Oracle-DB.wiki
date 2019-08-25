@@ -34,5 +34,9 @@
 
 [Oracle Clusterware – Rotinas Administrativas – Parte 5 – crs_start, crs_stop e crs_relocate ](https://www.viniciusdba.com.br/blog/2010/08/16/oracle-clusterware-–-rotinas-administrativas-–-parte-5–-crs_start-crs_stop-e-crs_relocate/)<br>
 
+[Oracle Clusterware – Rotinas Administrativas – Parte 6 – ocrcheck, ocrdump e ocrconfig](https://www.viniciusdba.com.br/blog/2010/08/18/oracle-clusterware-–-rotinas-administrativas-–-parte-6-–-ocrcheck-ocrdump-e-ocrconfig/)<br>
 
+[Oracle Clusterware – Rotinas Administrativas – Parte 7 – oifcfg](https://www.viniciusdba.com.br/blog/2010/08/25/oracle-clusterware-–-rotinas-administrativas-–-parte-7-–-oifcfg/)<br>
+
+[Oracle Clusterware – Rotinas Administrativas – Parte 8 – Análise e Troubleshooting](https://www.viniciusdba.com.br/blog/2010/09/01/oracle-clusterware-–-rotinas-administrativas-–-parte-8-–-troubleshooting/)<br>
 
