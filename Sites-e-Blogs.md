@@ -5,7 +5,7 @@
 
 Sites<br>
 
-[Technetwork - Comunidade Técnica Oracle Oficial](https://www.oracle.com/technetwork/pt/index.html)<br>
+[OTN – Oracle Technology Network - PortuguÊs](https://www.oracle.com/technetwork/pt/index.html)<br>
 [Profissionais Oracle - Site](https://www.profissionaloracle.com.br/swillians/)<br>
 [Fabioprado - Site](https://www.fabioprado.net/2013/07/quero-ser-dba-por-onde-devo-comecar.html)<br>
 [Dba-oracle - Site](www.dba-oracle.com/t_control_files.htm
