@@ -7,8 +7,7 @@ Obs:<br>
 - Os -- (Os traços iniciais não fazem parte do código)<br>
 
 
-Sempre desligar o banco ao sair do lab.<br>
-Montar ao retorar<br>
+Sempre desligar o banco ao sair do lab e monta-lo ao retora<br>
 - Setar o ORACLE_CID = curso para o banco curso em seguida ligar o banco com o comando startup<br>
 - Setar o ORACLE_CID = cursosql para o bancosql em seguida ligar o banco com o comando startup<br>
 
