@@ -1,5 +1,9 @@
 **Artigos**
 
+**Tablespaces**
+
+[Introdução ao conceito de Tablespaces](https://www.oracle.com/technetwork/pt/articles/database-performance/introducao-conceito-de-tablespaces-495850-ptb.html)<br>
+
 **Redo log**
 
 [Conhecendo melhor o seu Banco de Dados: Redo Log File](https://imasters.com.br/banco-de-dados/conhecendo-melhor-o-seu-banco-de-dados-redo-log-file) - OK<br>
