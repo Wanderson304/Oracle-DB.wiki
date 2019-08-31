@@ -27,3 +27,4 @@ Fóruns<br>
 
 [Glufke - Fórum](http://glufke.net/oracle/)<br>
 [Orafaq - Fórum](http://www.orafaq.com/)
+
