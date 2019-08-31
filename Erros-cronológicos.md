@@ -6,4 +6,5 @@ Erro: [ORA-12560: TNS:protocol adapter errorORA-12560: TNS:protocol adapter erro
 Erro: [SP2-0750: You may need to set ORACLE_HOME to your Oracle software directory](https://www.experts-exchange.com/questions/23137229/SP2-0750-You-may-need-to-set-ORACLE-HOME-to-your-Oracle-software-directory.html)<br>
 Erro: [SP2-0750](https://cursos.alura.com.br/forum/topico-o-path-para-o-oracle-naofunciona-18992)<br>
 Erro: [ORA-01033: ORACLE initialization or shutdown in progress](http://glufke.net/oracle/viewtopic.php?t=1570)<br>
+Erro: [ORA-02236: nome de arquivo inválido](http://www.dba-oracle.com/t_ora_02236.htm)<br>
 
