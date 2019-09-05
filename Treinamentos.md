@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-8 – Tablespaces e Datafiles  / Tablespaces e Datafiles - Parte 01 - 12:00
+8 – Tablespaces e Datafiles  / Tablespaces e Datafiles - Parte 02 - 00:00
 
 ===========Observações========<br>
 
