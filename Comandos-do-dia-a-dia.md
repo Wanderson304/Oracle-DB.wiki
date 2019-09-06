@@ -8,11 +8,11 @@ Obs:<br>
 
 
 Sempre desligar o banco ao sair do lab e monta-lo ao retora<br>
-- Setar o ORACLE_CID = curso para o banco curso em seguida ligar o banco com o comando startup<br>
-- Setar o ORACLE_CID = cursosql para o bancosql em seguida ligar o banco com o comando startup<br>
+- Setar o ORACLE_SID = curso para o banco curso em seguida ligar o banco com o comando startup<br>
+- Setar o ORACLE_SID = cursosql para o bancosql em seguida ligar o banco com o comando startup<br>
 
 **Setar o CID de uma instâcia.**<br>
-  -- set ORACLE_CID=[Nome do banco]
+  -- set ORACLE_SID=[Nome do banco]
 
 **Logar no banco com sysdba**<br>
   -- sqlplus sys/123 as sysdba
