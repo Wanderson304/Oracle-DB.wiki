@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-8 – Tablespaces e Datafiles  / Tablespaces e Datafiles - Parte 02 - 12:15
+9 – Estrutura de Armazenamento / Estrutura de Armazenamento - Conteúdo - ...
 
 ===========Observações========<br>
 
