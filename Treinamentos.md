@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-9 – Estrutura de Armazenamento / Estrutura de Armazenamento - Pratica - OK
+10 – Gerenciando Segmentos de Undo / Gerenciando Segmentos de Undo - Apresentação - ...
 
 ===========Observações========<br>
 
