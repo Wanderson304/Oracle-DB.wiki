@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-9 – Estrutura de Armazenamento / Estrutura de Armazenamento - Pratica - ...
+9 – Estrutura de Armazenamento / Estrutura de Armazenamento - Pratica - OK
 
 ===========Observações========<br>
 
