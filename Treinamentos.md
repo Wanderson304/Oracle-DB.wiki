@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-10 – Gerenciando Segmentos de Undo / Gerenciando Segmentos de Undo - Apresentação - OK
+10 – Gerenciando Segmentos de Undo / Gerenciando Segmentos de Undo - Prática - ...
 
 ===========Observações========<br>
 
