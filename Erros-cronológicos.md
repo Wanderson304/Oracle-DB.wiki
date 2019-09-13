@@ -8,4 +8,5 @@ Erro: [SP2-0750](https://cursos.alura.com.br/forum/topico-o-path-para-o-oracle-n
 Erro: [ORA-01033: ORACLE initialization or shutdown in progress](http://glufke.net/oracle/viewtopic.php?t=1570)<br>
 Erro: [ORA-02236: nome de arquivo inválido](http://www.dba-oracle.com/t_ora_02236.htm)<br>
 Erro: [ORA-01089: immediate shutdown in progress-no operations are permitted tips](http://www.dba-oracle.com/t_ora_01089_immediate_shutdown_in_progress_no_operations_are_permitted.htm)<br>
+Erro: [ORA-01031: insufficient privileges](http://www.dba-oracle.com/t_ora_01031_insufficient_privileges.htm)<br>
 
