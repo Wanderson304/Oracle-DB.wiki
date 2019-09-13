@@ -9,5 +9,5 @@ Erro: [ORA-01033: ORACLE initialization or shutdown in progress](http://glufke.n
 Erro: [ORA-02236: nome de arquivo inválido](http://www.dba-oracle.com/t_ora_02236.htm)<br>
 Erro: [ORA-01089: immediate shutdown in progress-no operations are permitted tips](http://www.dba-oracle.com/t_ora_01089_immediate_shutdown_in_progress_no_operations_are_permitted.htm)<br>
 Erro: [ORA-01031: insufficient privileges](http://www.dba-oracle.com/t_ora_01031_insufficient_privileges.htm)<br>
-Erro: [ORA-01031 - Solução 2](https://mrochadba.wordpress.com/2015/09/29/error-ora-01031-insufficient-privileges-erro-ora-01031-privilegios-insuficientes-windows-como-solucionar/)<br>
+Erro: [ORA-01031: insufficient privileges - Solução 2](https://mrochadba.wordpress.com/2015/09/29/error-ora-01031-insufficient-privileges-erro-ora-01031-privilegios-insuficientes-windows-como-solucionar/)<br>
 
