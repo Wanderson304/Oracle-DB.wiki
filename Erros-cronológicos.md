@@ -7,4 +7,5 @@ Erro: [SP2-0750: You may need to set ORACLE_HOME to your Oracle software directo
 Erro: [SP2-0750](https://cursos.alura.com.br/forum/topico-o-path-para-o-oracle-naofunciona-18992)<br>
 Erro: [ORA-01033: ORACLE initialization or shutdown in progress](http://glufke.net/oracle/viewtopic.php?t=1570)<br>
 Erro: [ORA-02236: nome de arquivo inválido](http://www.dba-oracle.com/t_ora_02236.htm)<br>
+Erro: [ORA-01089: immediate shutdown in progress-no operations are permitted tips](http://www.dba-oracle.com/t_ora_01089_immediate_shutdown_in_progress_no_operations_are_permitted.htm)<br>
 
