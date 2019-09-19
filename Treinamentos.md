@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-11 – Gerenciando Segmentos Temporários / Gerenciando Segmentos Temporários - Prática - OK
+11 – Gerenciando Tabelas  / Gerenciando Tabelas  - Prática - ...
 
 ===========Observações========<br>
 
