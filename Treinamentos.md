@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-11 – Gerenciando Tabelas  / Gerenciando Tabelas  - Prática - ...
+12 – Gerenciando Tabelas  / Gerenciando Tabelas  - Prática - OK
 
 ===========Observações========<br>
 
