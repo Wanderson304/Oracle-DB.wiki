@@ -4,10 +4,11 @@ Erro: [TNS LISTENER ERRO DE ADAPTADOR DE PROTOCOLO](http://glufke.net/oracle/vie
 Erro: [ORA-27101: shared memory realm does not exist](http://glufke.net/oracle/viewtopic.php?t=7974)<br>
 Erro: [ORA-12560: TNS:protocol adapter errorORA-12560: TNS:protocol adapter error](http://glufke.net/oracle/viewtopic.php?t=4674)<br>
 Erro: [SP2-0750: You may need to set ORACLE_HOME to your Oracle software directory](https://www.experts-exchange.com/questions/23137229/SP2-0750-You-may-need-to-set-ORACLE-HOME-to-your-Oracle-software-directory.html)<br>
-Erro: [SP2-0750](https://cursos.alura.com.br/forum/topico-o-path-para-o-oracle-naofunciona-18992)<br>
+Erro: [SP2-0750: O Path para o Oracle nao funciona](https://cursos.alura.com.br/forum/topico-o-path-para-o-oracle-naofunciona-18992)<br>
 Erro: [ORA-01033: ORACLE initialization or shutdown in progress](http://glufke.net/oracle/viewtopic.php?t=1570)<br>
 Erro: [ORA-02236: nome de arquivo inválido](http://www.dba-oracle.com/t_ora_02236.htm)<br>
 Erro: [ORA-01089: immediate shutdown in progress-no operations are permitted tips](http://www.dba-oracle.com/t_ora_01089_immediate_shutdown_in_progress_no_operations_are_permitted.htm)<br>
 Erro: [ORA-01031: insufficient privileges](http://www.dba-oracle.com/t_ora_01031_insufficient_privileges.htm)<br>
 Erro: [ORA-01031: insufficient privileges - Solução 2](https://mrochadba.wordpress.com/2015/09/29/error-ora-01031-insufficient-privileges-erro-ora-01031-privilegios-insuficientes-windows-como-solucionar/)<br>
+Erro: [ORA-01034: ORACLE Not Available](http://www.dba-oracle.com/sf_ora_01034_oracle_not_available.htm)<br>
 
