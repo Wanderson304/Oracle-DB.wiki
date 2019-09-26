@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-15 – Gerenciando Usuários / Gerenciando Usuários - Prática - OK
+15 – Gerenciando Privilégios / Gerenciando Privilégios - Apresentação - ...
 
 ===========Observações========<br>
 
