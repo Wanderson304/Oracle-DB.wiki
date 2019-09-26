@@ -85,6 +85,32 @@ Sempre desligar o banco ao sair do lab e monta-lo ao retora<br>
 
 **Trabalhando com datafiles**
 
+**Gerenciando Usuários**
+
+- Criando [usuario] <br>
+-- CREATE USER [aluno] <br>
+-- IDENTIFIED BY [aluno] -- Senha <br>
+-- DEFAULT TABLESPACE [users] <br>
+-- TEMPORARY TABLESPACE [temp]  -- Espaço de trabalho padrão <br>
+-- QUOTA 1m ON [users] <br>
+-- PASSWORD [EXPIRE]; -- Senha expira <br>
+
+- Exibir todos os usuários do Banco <br>
+-- SELECT * FROM [dba_users]; <br>
+
+- Bloquear usuário; <br>
+-- ALTER USER [aluno] account lock; <br>
+
+- Desbloquear usuário; <br>
+-- ALTER USER [aluno] account unlock; <br>
+
+- Alterar a senha de um usuário <br>
+-- ALTER USER [aluno] IDENTIFIED BY aluno; <br>
+
+- Excluir usuário <br>
+-- DROP USER [aluno]; <br>
+
+
 
 
 
