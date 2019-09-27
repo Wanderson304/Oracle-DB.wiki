@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-16 – Gerenciando Privilégios / Gerenciando Privilégios - Prática - OK
+16 – Backup e Recovery / Backup e Recovery - Considerações - OK
 
 ===========Observações========<br>
 
