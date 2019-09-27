@@ -110,6 +110,10 @@ Sempre desligar o banco ao sair do lab e monta-lo ao retora<br>
 - Excluir usuário <br>
 -- DROP USER [aluno]; <br>
 
+**Gerenciando Privilégios**
+
+
+
 
 
 
