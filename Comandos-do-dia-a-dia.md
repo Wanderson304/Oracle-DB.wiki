@@ -117,6 +117,9 @@ Sempre desligar o banco ao sair do lab e monta-lo ao retora<br>
 - Colocar a tablespace em modo de Backup. <br>
 -- ALTER TABLESPACE [Nome da tbs] BEGIN BACKUP;
 
+- Tirar a tablespace do modo backup.
+-- Alter TABLESPACE TBS_CURSO end backup;
+
 - Colocar o Banco inteiro em modo de Backup. <br>
 -- ALTER DATABASE BEGIN BACKUP;
 
