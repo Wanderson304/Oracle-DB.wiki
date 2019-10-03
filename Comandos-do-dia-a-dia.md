@@ -112,6 +112,13 @@ Sempre desligar o banco ao sair do lab e monta-lo ao retora<br>
 
 **Gerenciando Privilégios**
 
+**Backup**
+
+- Colocar o Banco em modo de Backup.
+-- ALTER TABLESPACE [Nome da tbs] BAGIN BACKUP;
+
+
+
 
 
 
