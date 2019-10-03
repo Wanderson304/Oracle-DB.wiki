@@ -112,6 +112,9 @@ Sempre desligar o banco ao sair do lab e monta-lo ao retora<br>
 
 **Backup**
 
+- Escrever os arquivos em disco antes de realizar o Backup. <br>
+-- ALTER SYSTEM SWITCH LOGFILE;
+
 - Colocar a tablespace em modo de Backup. <br>
 -- ALTER TABLESPACE [Nome da tbs] BEGIN BACKUP;
 
@@ -119,6 +122,9 @@ Sempre desligar o banco ao sair do lab e monta-lo ao retora<br>
 -- Alter TABLESPACE TBS_CURSO end backup; 
 
 - Colocar o Banco inteiro em modo de Backup. <br>
+-- ALTER DATABASE BEGIN BACKUP;
+
+- Tirar o Banco inteiro do modo Backup. <br>
 -- ALTER DATABASE BEGIN BACKUP;
 
 - Verificar se banco esta em modo Backup. <br>
