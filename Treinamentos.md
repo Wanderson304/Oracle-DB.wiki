@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-20 – Backups Físicos / Backups Físicos - Pratica - ...
+20 – Backups Físicos / Backups Físicos - Pratica - OK
 
 =====================Observações=====================<br>
 
