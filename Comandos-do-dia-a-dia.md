@@ -114,9 +114,13 @@ Sempre desligar o banco ao sair do lab e monta-lo ao retora<br>
 
 **Backup**
 
-- Colocar o Banco em modo de Backup.
--- ALTER TABLESPACE [Nome da tbs] BAGIN BACKUP;
+- Colocar o Banco em modo de Backup. <br>
+-- ALTER TABLESPACE [Nome da tbs] BEGIN BACKUP;
 
+- Verificar se banco esta em modo Backup. <br>
+- É necessário saber o número do datafile. <br>
+- Será exibido ATIVO a direita do datafile. <br>
+-- SELECT * FROM V$BACKUP; <br>
 
 
 
