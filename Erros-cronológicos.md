@@ -11,4 +11,5 @@ Erro: [ORA-01089: immediate shutdown in progress-no operations are permitted tip
 Erro: [ORA-01031: insufficient privileges](http://www.dba-oracle.com/t_ora_01031_insufficient_privileges.htm)<br>
 Erro: [ORA-01031: insufficient privileges - Solução 2](https://mrochadba.wordpress.com/2015/09/29/error-ora-01031-insufficient-privileges-erro-ora-01031-privilegios-insuficientes-windows-como-solucionar/)<br>
 Erro: [ORA-01034: ORACLE Not Available](http://www.dba-oracle.com/sf_ora_01034_oracle_not_available.htm)<br>
+Erro: [ORA-10873: FILE 1 NEEDS TO BE EITHER TAKEN OUT OF BACKUP MODE OR MEDIA RECOVERED](http://www.tomas-solar.com/blog/ora-10873-file-1-needs-either-taken-backup-mode-media-recovered/) <br>
 
