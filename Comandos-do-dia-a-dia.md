@@ -132,6 +132,9 @@ Sempre desligar o banco ao sair do lab e monta-lo ao retora<br>
 - Será exibido ATIVO a direita do datafile. <br>
 -- SELECT * FROM V$BACKUP; <br>
 
+**Recovery**
+
+
 
 
 
