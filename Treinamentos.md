@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-21 – Recovery imcompleto do Banco de Dados / Apresentação - ...
+23 – Export e Import / Apresentação - ...
 
 =====================Observações=====================<br>
 
