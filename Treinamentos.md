@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-23 – Export e Import / Apresentação - ...
+23 – Export e Import / Apresentação - OK
 
 =====================Observações=====================<br>
 
