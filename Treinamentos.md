@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-21 – Recovery Completo do Banco de Dados / Prático - 10:55
+21 – Recovery imcompleto do Banco de Dados / Apresentação - ...
 
 =====================Observações=====================<br>
 
