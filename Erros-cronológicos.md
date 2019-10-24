@@ -1,7 +1,7 @@
 **Erros cronológicos**
 
 Erro: [TNS LISTENER ERRO DE ADAPTADOR DE PROTOCOLO](http://glufke.net/oracle/viewtopic.php?f=6&t=8367)<br>
-Erro: [ORA-27101: shared memory realm does not exist](http://glufke.net/oracle/viewtopic.php?t=7974)<br>
+Erro: [Shared memory realm does not exist](http://glufke.net/oracle/viewtopic.php?t=7974)<br>
 Erro: [ORA-12560: TNS:protocol adapter errorORA-12560: TNS:protocol adapter error](http://glufke.net/oracle/viewtopic.php?t=4674)<br>
 Erro: [SP2-0750: You may need to set ORACLE_HOME to your Oracle software directory](https://www.experts-exchange.com/questions/23137229/SP2-0750-You-may-need-to-set-ORACLE-HOME-to-your-Oracle-software-directory.html)<br>
 Erro: [SP2-0750: O Path para o Oracle nao funciona](https://cursos.alura.com.br/forum/topico-o-path-para-o-oracle-naofunciona-18992)<br>
@@ -12,4 +12,5 @@ Erro: [ORA-01031: insufficient privileges](http://www.dba-oracle.com/t_ora_01031
 Erro: [ORA-01031: insufficient privileges - Solução 2](https://mrochadba.wordpress.com/2015/09/29/error-ora-01031-insufficient-privileges-erro-ora-01031-privilegios-insuficientes-windows-como-solucionar/)<br>
 Erro: [ORA-01034: ORACLE Not Available](http://www.dba-oracle.com/sf_ora_01034_oracle_not_available.htm)<br>
 Erro: [ORA-10873: FILE 1 NEEDS TO BE EITHER TAKEN OUT OF BACKUP MODE OR MEDIA RECOVERED](http://www.tomas-solar.com/blog/ora-10873-file-1-needs-either-taken-backup-mode-media-recovered/) <br>
+
 
