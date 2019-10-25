@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-23 – Export e Import / Prática - OK
+23 – Export e Import / Aula 01 - Usando expdp - ...
 
 =====================Observações=====================<br>
 
