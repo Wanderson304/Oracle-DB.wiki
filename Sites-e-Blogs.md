@@ -14,7 +14,7 @@ Sites<br>
 [dbaforums - Site](http://dbaforums.org/)<br>
 [Asktom - Site](https://asktom.oracle.com/pls/apex/f?p=100:1000::::::) <br>
 [rebellionrider](http://www.rebellionrider.com/) - Site Internacional <br>
-[Oracle-base](https://oracle-base.com/) - Site Internacional <br>
+[Oracle-base](https://oracle-base.com/) - Veja artigos sobre Oracle 11g Articles (Site Internacional)<br>
 
 Blogs<br>
 
