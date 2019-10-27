@@ -14,3 +14,7 @@
 
 
 [Oracle Database Backup and Recovery](https://www.youtube.com/watch?v=J5bZqz83Q34&list=PLJivLVlqh_a4OtPb-S80z_X6MevQNWmcG)<br>
+
+**Artigos**
+
+[Criando e restaurando DUMPs (backups lógicos) no Oracle Database 11g (exp e imp)](https://www.dirceuresende.com/blog/criando-e-restaurando-dumps-backups-logicos-no-oracle-database-11g-exp-e-imp/) <br>
