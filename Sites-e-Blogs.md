@@ -12,8 +12,9 @@ Sites<br>
 )<br>
 [Dba-scripts - Site](https://www.dba-scripts.com/articles/rman/rman-backup-script/)<br>
 [dbaforums - Site](http://dbaforums.org/)<br>
-[Asktom - Site](https://asktom.oracle.com/pls/apex/f?p=100:1000::::::)<br>
-[rebellionrider - Site Internacional](http://www.rebellionrider.com/)<br>
+[Asktom - Site](https://asktom.oracle.com/pls/apex/f?p=100:1000::::::) <br>
+[rebellionrider](http://www.rebellionrider.com/) - Site Internacional <br>
+[Oracle-base](https://oracle-base.com/) - Site Internacional <br>
 
 Blogs<br>
 
