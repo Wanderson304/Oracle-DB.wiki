@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-25 – Criação e Manutenção de Recovery / Apresentação - ...
+25 – Criação e Manutenção de Recovery / Apresentação - OK
 
 =====================Observações=====================<br>
 
