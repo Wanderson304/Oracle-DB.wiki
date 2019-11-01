@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-24 – Recovery Manager (RMAN) / Prática - 2:00
+24 – Recovery Manager (RMAN) / Prática - OK
 
 =====================Observações=====================<br>
 
