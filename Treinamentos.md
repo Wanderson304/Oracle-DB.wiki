@@ -3,7 +3,7 @@ Treinamentos
 
 Mastertraining - ORACLE - DBA <br>
 
-24 – Recovery Manager (RMAN) / Prática - OK
+25 – Criação e Manutenção de Recovery / Apresentação - ...
 
 =====================Observações=====================<br>
 
