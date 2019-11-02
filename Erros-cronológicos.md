@@ -12,5 +12,6 @@ Erro: [ORA-01031: insufficient privileges](http://www.dba-oracle.com/t_ora_01031
 Erro: [ORA-01031: insufficient privileges - Solução 2](https://mrochadba.wordpress.com/2015/09/29/error-ora-01031-insufficient-privileges-erro-ora-01031-privilegios-insuficientes-windows-como-solucionar/)<br>
 Erro: [ORA-01034: ORACLE Not Available](http://www.dba-oracle.com/sf_ora_01034_oracle_not_available.htm)<br>
 Erro: [ORA-10873: FILE 1 NEEDS TO BE EITHER TAKEN OUT OF BACKUP MODE OR MEDIA RECOVERED](http://www.tomas-solar.com/blog/ora-10873-file-1-needs-either-taken-backup-mode-media-recovered/) <br>
+Erro: [ORA-12505: TNS: listener does not currently know of SID given in connect descriptor tips. ](https://lucasrehem.blogspot.com/2011/04/comandos-de-ligardeligar-banco-de-dados.html) - Reiniciar o Banco<br>
 
 
