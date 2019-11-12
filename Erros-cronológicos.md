@@ -14,6 +14,7 @@ Erro: [ORA-01034: ORACLE Not Available](http://www.dba-oracle.com/sf_ora_01034_o
 Erro: [ORA-10873: FILE 1 NEEDS TO BE EITHER TAKEN OUT OF BACKUP MODE OR MEDIA RECOVERED](http://www.tomas-solar.com/blog/ora-10873-file-1-needs-either-taken-backup-mode-media-recovered/) <br>
 Erro: [ORA-12505: TNS: listener does not currently know of SID given in connect descriptor tips. ](https://lucasrehem.blogspot.com/2011/04/comandos-de-ligardeligar-banco-de-dados.html) - Reiniciar o Banco<br>
 Erro: [17002: The Network Adapter could not establish the connection](https://community.oracle.com/thread/2601351?start=0&tstart=0) <br>
+Erro: [ORA-12541: TNS: no listener](http://www.dba-oracle.com/t_ora_12541_tns_no_listener.htm) <br>
 
 
 
