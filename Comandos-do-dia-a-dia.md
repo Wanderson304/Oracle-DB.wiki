@@ -39,6 +39,9 @@ Sempre desligar o banco ao sair do lab e monta-lo ao retora<br>
       exemplo: <br>
       -- startup pfile=F:\oracle\admin\curso\pfile\onit.ora
 
+    - Logar em uma instacia inativa 
+    -- sqplus / as sysdba;
+
 **Informações do arquive log**<br>
   
    - Exibir infomações do archive log<br>
