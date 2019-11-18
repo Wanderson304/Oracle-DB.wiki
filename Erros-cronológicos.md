@@ -16,6 +16,6 @@ Erro: [ORA-12505: TNS: listener does not currently know of SID given in connect 
 Erro: [17002: The Network Adapter could not establish the connection](https://community.oracle.com/thread/2601351?start=0&tstart=0) <br>
 Erro: [ORA-12541: TNS: no listener](http://www.dba-oracle.com/t_ora_12541_tns_no_listener.htm) - Verificar todos os serviços <br>
 Erro: [ORA-38708: not enough space for first flashback database log](https://dbaclass.com/article/ora-38706-cannot-turn-on-flashback-database-logging/) <br>
-
+Erro: [ORA-01261 : parameter db_recovery_file_dest destination string cannot be translated](http://www.dba-oracle.com/t_ora_01261_parameter_cannot_be_translated.htm) <br>
 
 
