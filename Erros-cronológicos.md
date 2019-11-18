@@ -15,6 +15,7 @@ Erro: [ORA-10873: FILE 1 NEEDS TO BE EITHER TAKEN OUT OF BACKUP MODE OR MEDIA RE
 Erro: [ORA-12505: TNS: listener does not currently know of SID given in connect descriptor tips. ](https://lucasrehem.blogspot.com/2011/04/comandos-de-ligardeligar-banco-de-dados.html) - Reiniciar o Banco<br>
 Erro: [17002: The Network Adapter could not establish the connection](https://community.oracle.com/thread/2601351?start=0&tstart=0) <br>
 Erro: [ORA-12541: TNS: no listener](http://www.dba-oracle.com/t_ora_12541_tns_no_listener.htm) - Verificar todos os serviços <br>
+Erro: [ORA-38708: not enough space for first flashback database log](https://www.allinterview.com/showanswers/45286/ora-38708-not-enough-space-for-first-flashback-database-log-file.html) <br>
 
 
 
