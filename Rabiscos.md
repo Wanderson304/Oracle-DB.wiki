@@ -1,1 +1,0 @@
-**Rabiscos de aulas e artigos**
