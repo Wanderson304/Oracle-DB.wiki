@@ -25,6 +25,7 @@ Blogs<br>
 [DBArj](https://www.dbarj.com.br/)<br>
 [Eduardo Legatti](https://eduardolegatti.blogspot.com/)<br>
 [MRochadba](https://mrochadba.wordpress.com/2015/09/29/error-ora-01031-insufficient-privileges-erro-ora-01031-privilegios-insuficientes-windows-como-solucionar/)<br>
+[dbarj](https://www.dbarj.com.br/) - Segurança <br>
 
 Fóruns<br>
 
