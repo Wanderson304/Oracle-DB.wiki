@@ -31,8 +31,11 @@ Sempre desligar o banco ao sair do lab e monta-lo ao retora<br>
    - Forçar ligamento<br>
    -- startup force
 
-   - Ligar o banco e monta-lo<br>
+   - Ligar o banco sem monta-lo<br>
    -- startup nomount
+
+   - Ligar o banco e monta-lo<br>
+   -- startup mount;
 
    - Ligar o banco apontado para um caminho especifico<br>
    -- startup [F]:\Caminho\caminho\caminho\caminho\[arquivo .ora]<br>
