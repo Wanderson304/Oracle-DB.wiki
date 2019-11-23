@@ -18,6 +18,6 @@ Erro: [ORA-12541: TNS: no listener](http://www.dba-oracle.com/t_ora_12541_tns_no
 Erro: [ORA-38708: not enough space for first flashback database log](https://dbaclass.com/article/ora-38706-cannot-turn-on-flashback-database-logging/) <br>
 Erro: [ORA-01261 : parameter db_recovery_file_dest destination string cannot be translated](http://www.dba-oracle.com/t_ora_01261_parameter_cannot_be_translated.htm) <br>
 Erro: [ORA-27101: shared memory realm does not exist](http://glufke.net/oracle/viewtopic.php?f=10&t=7974) <br>
-Erro: [ORA-01092: ORACLE instance terminated](https://community.oracle.com/thread/415331?start=15&tstart=0) <br>
+Erro: [ORA-01092: ORACLE instance terminated](https://community.oracle.com/thread/931715?start=15&tstart=0) <br>
 
 
