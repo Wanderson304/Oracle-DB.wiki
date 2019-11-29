@@ -19,5 +19,6 @@ Erro: [ORA-38708: not enough space for first flashback database log](https://dba
 Erro: [ORA-01261 : parameter db_recovery_file_dest destination string cannot be translated](http://www.dba-oracle.com/t_ora_01261_parameter_cannot_be_translated.htm) <br>
 Erro: [ORA-27101: shared memory realm does not exist](http://glufke.net/oracle/viewtopic.php?f=10&t=7974) <br>
 Erro: [ORA-01092: ORACLE instance terminated](https://community.oracle.com/thread/931715?start=15&tstart=0) <br>
+Erro: [ORA-011033: ORACLE initialization or shutdown in progress](https://stackoverflow.com/questions/53676/how-to-resolve-ora-011033-oracle-initialization-or-shutdown-in-progress) <br>
 
 
