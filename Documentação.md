@@ -5,3 +5,5 @@
 [Oracle Database 12c R1](https://docs.oracle.com/en/database/oracle/oracle-database/index.html)<br>
 [Oracle Database 11c R2](https://docs.oracle.com/en/database/oracle/oracle-database/index.html)<br>
 
+[Database Security Guide](https://docs.oracle.com/cd/B28359_01/network.111/b28531/users.htm#DBSEG002) <br>
+
