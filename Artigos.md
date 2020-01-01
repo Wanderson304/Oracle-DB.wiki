@@ -45,4 +45,9 @@
 [Oracle Clusterware – Rotinas Administrativas – Parte 8 – Análise e Troubleshooting](https://www.viniciusdba.com.br/blog/2010/09/01/oracle-clusterware-–-rotinas-administrativas-–-parte-8-–-troubleshooting/)<br>
 
 
+**Teste de DBA**
+
+[Teste DBA 19c Parte 1](https://github.com/souzacristsf/article_database/blob/master/ORACLE/TESTE_DBA/test_solved.md) <br>
+[Teste DBA 19c Parte 2](https://www.linkedin.com/pulse/resolvendo-teste-para-vaga-de-dba-parte-2-michel-ferreira-souza/) <br>
+[Teste DBA 19c Parte 3](https://www.linkedin.com/pulse/resolvendo-teste-para-vaga-de-dba-parte-3-michel-ferreira-souza/) <br>
 
