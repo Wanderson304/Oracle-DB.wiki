@@ -51,3 +51,8 @@
 [Teste DBA 19c Parte 2](https://www.linkedin.com/pulse/resolvendo-teste-para-vaga-de-dba-parte-2-michel-ferreira-souza/) <br>
 [Teste DBA 19c Parte 3](https://www.linkedin.com/pulse/resolvendo-teste-para-vaga-de-dba-parte-3-michel-ferreira-souza/) <br>
 
+**Infraestrutura**
+
+[Oracle Database 12c R1 - Database Multitenant](https://www.oracle.com/technetwork/pt/articles/database-performance/database-multitenant-oracle-12cr1-2555858-ptb.html) <br>
+[Clonando a quente um Pluggable Database (PDB) em um ambiente Multi-Tenant usando Oracle Database 12c R2](https://www.oracle.com/technetwork/pt/articles/database-performance/pdb-multi-tenant-3746608-ptb.html) <br>
+[]() <br>
