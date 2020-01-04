@@ -12,3 +12,6 @@ Porta padrão do LITENER **1521**. Pode ser alterada<br>
 O listener pode usar dois tipos de protocolo de comunicação: **TCP/IP** e **ICP** <br>
 
 Arquivos usados pelo listener: **listener.ora** e **tnsnames.ora** <br>
+**listener.ora**: Arquivo de configuração do **LISTERNER** <br>
+**listener.ora**: Arquivo de configuração local de rede do banco <br>
+
