@@ -32,4 +32,5 @@ O ORCLE usa um registro chamado **REGISTRO DINAMICO** para que o ORACLE ser reco
 Exibir parâmetros da instancia de banco de dados: **show parameter instance** <br>
 Exibir nome e o local onde estão os listener da base: **show parameter local_listener** <br> 
 Exibir os serviços do listener: **show parameter servi** <br>
+Exibir os remote listener: **show parameter remote_l** <br>
 
