@@ -9,6 +9,6 @@
 
 Ao criar o banco um lister padrão é criado chamado de LISTENER <br>
 Porta padrão do LITENER 1521 <br>
-O listener pode usar dois tipos de protocolo de comunicação: TCP/IP
+O listener pode usar dois tipos de protocolo de comunicação: TCP/IP e ICP <br>
 
 
