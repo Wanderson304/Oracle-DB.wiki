@@ -12,6 +12,10 @@ O **LISTERNER** é usado para criar conexões com o banco e subi os processos pa
 Porta padrão do LITENER **1521**. Pode ser alterada<br>
 O listener pode usar dois tipos de protocolo de comunicação: **TCP/IP** e **ICP** <br>
 
+Quando criar um novo **LISTENER** ?  <br>
+Quando houver demorar para abrir conexões com o banco <br>
+Quando existir muitos eventos de espera <br>
+
 Arquivos usados pelo listener: **listener.ora** e **tnsnames.ora** <br>
 **listener.ora**: Arquivo de configuração do **LISTERNER** <br>
 **listener.ora**: Arquivo de configuração local de rede do banco <br>
