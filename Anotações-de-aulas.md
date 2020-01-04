@@ -7,6 +7,7 @@
 **Oracle Database 12c R2: Administration - Lesson 04/11 PT-BR** <br>
 **Oracle Database 12c R2: Administration - Lesson 05/11 PT-BR** <br>
 
+Ao criar o banco um lister padrão é criado chamado de LISTENER <br>
 Porta padrão do LITENER 1521 <br>
 O listener pode usar dois tipos de protocolo de comunicação: TCP/IP ou 
 
