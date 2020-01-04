@@ -16,7 +16,12 @@ Quando criar um novo **LISTENER** ?  <br>
 Quando houver demorar para abrir conexões com o banco <br>
 Quando existir muitos eventos de espera <br>
 
-Arquivos usados pelo listener: **listener.ora** e **tnsnames.ora** <br>
+Arquivos usados pelo listener: **listener.ora**, **tnsnames.ora** e **sqlnet.ora**<br>
 **listener.ora**: Arquivo de configuração do **LISTERNER** <br>
-**listener.ora**: Arquivo de configuração local de rede do banco <br>
+**tnsnames.ora**: Arquivo de configuração local de rede do banco <br>
+**sqlnet.ora**: Arquivo que guarda o caminho de diretórios para conexões com o banco <br>
+
+Um único LISTENER pode suportar conexão para até 9.000.000 Milhões de clientes. <br>
+
+
 
