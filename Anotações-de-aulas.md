@@ -8,6 +8,7 @@
 **Oracle Database 12c R2: Administration - Lesson 05/11 PT-BR** <br>
 
 Ao criar o banco um lister padrão é criado chamado de **LISTENER**<br>
+O **LISTERNER** é usado para criar conexões com o banco e subi os processos para o servidor <br>
 Porta padrão do LITENER **1521**. Pode ser alterada<br>
 O listener pode usar dois tipos de protocolo de comunicação: **TCP/IP** e **ICP** <br>
 
