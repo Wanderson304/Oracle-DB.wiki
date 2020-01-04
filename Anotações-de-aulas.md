@@ -30,5 +30,6 @@ REGISTRAR UM BANCO NO LISTENER <br>
 O ORCLE usa um registro chamado **REGISTRO DINAMICO** para que o ORACLE ser reconhecendo pelo LISTENER. <br>
 
 Exibir parâmetros da instancia de banco de dados: **show parameter instance** <br>
-Exibir o local onde estão os listener: **show parameter local_listener** <br> 
+Exibir nome e o local onde estão os listener da base: **show parameter local_listener** <br> 
+Exibir os serviços do listener: **show parameter servi** <br>
 
