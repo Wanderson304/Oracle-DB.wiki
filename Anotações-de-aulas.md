@@ -10,14 +10,14 @@
 Ao criar o banco um lister padrão é criado chamado de **LISTENER**<br>
 O **LISTERNER** é usado para criar conexões com o banco e subi os processos para o servidor <br>
 Porta padrão do LITENER **1521**. Pode ser alterada<br>
-O listener pode usar dois tipos de protocolo de comunicação: **TCP/IP** e **ICP** <br>
+O listener pode usar dois tipos de protocolo de comunicação: **TCP/IP** e **IPC** <br>
 
 Quando criar um novo **LISTENER** ?  <br>
 Quando houver demorar para abrir conexões com o banco <br>
 Quando existir muitos eventos de espera <br>
 
 Arquivos usados pelo listener: **listener.ora**, **tnsnames.ora** e **sqlnet.ora**<br>
-**listener.ora**: Arquivo de configuração do **LISTERNER** <br>
+**listener.ora**: Arquivo de configuração do **LISTERNER**: **HOST**, **PORTA** E **PERMISSÃO** <br>
 **tnsnames.ora**: Arquivo de configuração local de rede do banco <br>
 **sqlnet.ora**: Arquivo que guarda o caminho de diretórios para conexões com o banco <br>
 
