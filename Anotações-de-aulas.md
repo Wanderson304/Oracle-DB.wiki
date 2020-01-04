@@ -12,6 +12,8 @@ O **LISTERNER** é usado para criar conexões com o banco e subi os processos pa
 Porta padrão do LITENER **1521**. Pode ser alterada<br>
 O listener pode usar dois tipos de protocolo de comunicação: **TCP/IP** e **IPC** <br>
 
+O listener pode ter um apelido padrão chamado **ORCL** <BR>
+
 Quando criar um novo **LISTENER** ?  <br>
 Quando houver demorar para abrir conexões com o banco <br>
 Quando existir muitos eventos de espera <br>
@@ -23,5 +25,10 @@ Arquivos usados pelo listener: **listener.ora**, **tnsnames.ora** e **sqlnet.ora
 
 Um único LISTENER pode suportar conexão para até 9.000.000 Milhões de clientes. <br>
 
+REGISTRAR UM BANCO NO LISTENER <br> 
 
+O ORCLE usa um registro chamado **REGISTRO DINAMICO** para que o ORACLE ser reconhecendo pelo LISTENER. <br>
+
+Exibir parâmetros da instancia de banco de dados: **show parameter instance** <br>
+Exibir o local onde estão os listener: **show parameter local_listener** <br> 
 
