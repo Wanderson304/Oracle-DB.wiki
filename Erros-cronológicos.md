@@ -1,7 +1,7 @@
 **Erros cronológicos**
 
 Dica: Logando no linux use a tag "oerr ora [número do erro]" será exibido detalhes do erro 
-e suas possíveis causas. <br> Esse utilitário está disponível apenas no linux. [Saiba mais](http://www.oracledistilled.com/oracle-database/troubleshooting/using-the-oerr-utility-to-aid-in-error-investigation/)<br>
+e suas possíveis causas. Esse utilitário está disponível apenas no linux. [Saiba mais](http://www.oracledistilled.com/oracle-database/troubleshooting/using-the-oerr-utility-to-aid-in-error-investigation/)<br>
 
 Erro: [TNS LISTENER ERRO DE ADAPTADOR DE PROTOCOLO](http://glufke.net/oracle/viewtopic.php?f=6&t=8367)<br>
 Erro: [Shared memory realm does not exist](http://glufke.net/oracle/viewtopic.php?t=7974)<br>
