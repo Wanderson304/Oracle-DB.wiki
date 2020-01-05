@@ -1,5 +1,7 @@
 **Erros cronológicos**
 
+Dica: Logando do oracle ou no linux use a tag "oerr ora [erro]" o será exibido detalhes do erro e suas possíveis causas. <br>
+
 Erro: [TNS LISTENER ERRO DE ADAPTADOR DE PROTOCOLO](http://glufke.net/oracle/viewtopic.php?f=6&t=8367)<br>
 Erro: [Shared memory realm does not exist](http://glufke.net/oracle/viewtopic.php?t=7974)<br>
 Erro: [ORA-12560: TNS:protocol adapter errorORA-12560: TNS:protocol adapter error](http://glufke.net/oracle/viewtopic.php?t=4674)<br>
