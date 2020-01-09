@@ -56,3 +56,7 @@
 [Oracle Database 12c R1 - Database Multitenant](https://www.oracle.com/technetwork/pt/articles/database-performance/database-multitenant-oracle-12cr1-2555858-ptb.html) <br>
 [Clonando a quente um Pluggable Database (PDB) em um ambiente Multi-Tenant usando Oracle Database 12c R2](https://www.oracle.com/technetwork/pt/articles/database-performance/pdb-multi-tenant-3746608-ptb.html) <br>
 []() <br>
+
+**Outros**
+
+[Instalando o schema de exemplo HR](https://www.fabioprado.net/2010/12/instalando-o-schema-de-exemplo-hr.html) <br>
